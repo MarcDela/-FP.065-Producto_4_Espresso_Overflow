@@ -3,6 +3,7 @@ package Espresso.Overflow.Libreria.model;
 import jakarta.persistence.*;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 @Entity
 @Table(name = "usuarios")
@@ -32,6 +33,7 @@ public class Usuario {
         }
     }
     
+    @JsonIgnore
     @Column(nullable = false)
     private String password;
 }
